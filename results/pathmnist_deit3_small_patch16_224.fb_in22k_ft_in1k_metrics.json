@@ -1,0 +1,113 @@
+{
+  "dataset": "pathmnist",
+  "model": "deit3_small_patch16_224.fb_in22k_ft_in1k",
+  "model_type": "vit",
+  "num_classes": 9,
+  "best_epoch": 26,
+  "best_val_auc_macro_ovr": 1.0,
+  "checkpoint": "results/pathmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_best.pth",
+  "test_predictions_file": "results/pathmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_test_predictions.npz",
+  "training_history_file": "results/pathmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_history.json",
+  "train_time_s": 9762.6,
+  "per_class": {
+    "class_names": [
+      "adipose",
+      "background",
+      "debris",
+      "lymphocytes",
+      "mucus",
+      "smooth muscle",
+      "normal colon mucosa",
+      "cancer-associated stroma",
+      "colorectal adenocarcinoma epithelium"
+    ],
+    "recall": [
+      0.9857997010463379,
+      1.0,
+      0.9852507374631269,
+      1.0,
+      0.9594202898550724,
+      0.8868243243243243,
+      0.941970310391363,
+      0.7458432304038005,
+      0.9732360097323601
+    ],
+    "f1": [
+      0.9876450767502808,
+      0.994131455399061,
+      0.9766081871345029,
+      0.9672006102212052,
+      0.9488772097467749,
+      0.8706467661691543,
+      0.9477257298031229,
+      0.8418230563002681,
+      0.970873786407767
+    ],
+    "auc_ovr": [
+      0.9997964587142536,
+      1.0,
+      0.9998620153775237,
+      0.999895425819317,
+      0.9978545850481324,
+      0.9914907222796567,
+      0.9985678952419456,
+      0.9707166199444113,
+      0.9987599300716753
+    ]
+  },
+  "accuracy": 0.956,
+  "accuracy_ci": [
+    0.9511,
+    0.961
+  ],
+  "balanced_accuracy": 0.942,
+  "balanced_accuracy_ci": [
+    0.9361,
+    0.9483
+  ],
+  "f1_macro": 0.9451,
+  "f1_macro_ci": [
+    0.9388,
+    0.9509
+  ],
+  "auc_macro_ovr": 0.9952,
+  "auc_macro_ovr_ci": [
+    0.994,
+    0.9963
+  ],
+  "ap_macro": 0.9727,
+  "ap_macro_ci": [
+    0.9673,
+    0.978
+  ],
+  "mcc": 0.9495,
+  "mcc_ci": [
+    0.9439,
+    0.9553
+  ],
+  "cohen_kappa": 0.9494,
+  "cohen_kappa_ci": [
+    0.9438,
+    0.9552
+  ],
+  "ece": 0.0368,
+  "ece_ci": [
+    0.0323,
+    0.0414
+  ],
+  "brier": 0.0087,
+  "brier_ci": [
+    0.0077,
+    0.0097
+  ],
+  "min_per_class_recall": 0.7458,
+  "min_per_class_recall_ci": [
+    0.7024,
+    0.7869
+  ],
+  "min_per_class_auc": 0.9707,
+  "min_per_class_auc_ci": [
+    0.961,
+    0.9791
+  ]
+}

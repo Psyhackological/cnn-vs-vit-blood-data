@@ -1,0 +1,109 @@
+{
+  "dataset": "bloodmnist",
+  "model": "deit3_small_patch16_224.fb_in22k_ft_in1k",
+  "model_type": "vit",
+  "num_classes": 8,
+  "best_epoch": 6,
+  "best_val_auc_macro_ovr": 0.9999,
+  "checkpoint": "results/bloodmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_best.pth",
+  "test_predictions_file": "results/bloodmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_test_predictions.npz",
+  "training_history_file": "results/bloodmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_history.json",
+  "train_time_s": 483.7,
+  "per_class": {
+    "class_names": [
+      "basophil",
+      "eosinophil",
+      "erythroblast",
+      "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+      "lymphocyte",
+      "monocyte",
+      "neutrophil",
+      "platelet"
+    ],
+    "recall": [
+      0.9918032786885246,
+      1.0,
+      0.9967845659163987,
+      0.9827288428324698,
+      0.9835390946502057,
+      0.9612676056338029,
+      0.9714714714714715,
+      1.0
+    ],
+    "f1": [
+      0.9938398357289527,
+      0.9991993594875901,
+      0.9872611464968153,
+      0.9701619778346121,
+      0.9855670103092784,
+      0.975,
+      0.9803030303030303,
+      1.0
+    ],
+    "auc_ovr": [
+      0.9999935499517537,
+      0.9996625276165856,
+      0.9999855253771157,
+      0.9991966055673654,
+      0.9997118823599489,
+      0.9987821413658874,
+      0.9986113154897184,
+      1.0
+    ]
+  },
+  "accuracy": 0.9863,
+  "accuracy_ci": [
+    0.9828,
+    0.9901
+  ],
+  "balanced_accuracy": 0.9859,
+  "balanced_accuracy_ci": [
+    0.9816,
+    0.9902
+  ],
+  "f1_macro": 0.9864,
+  "f1_macro_ci": [
+    0.9823,
+    0.9904
+  ],
+  "auc_macro_ovr": 0.9995,
+  "auc_macro_ovr_ci": [
+    0.999,
+    0.9999
+  ],
+  "ap_macro": 0.9969,
+  "ap_macro_ci": [
+    0.9937,
+    0.9992
+  ],
+  "mcc": 0.984,
+  "mcc_ci": [
+    0.9798,
+    0.9884
+  ],
+  "cohen_kappa": 0.9839,
+  "cohen_kappa_ci": [
+    0.9798,
+    0.9884
+  ],
+  "ece": 0.0033,
+  "ece_ci": [
+    0.0026,
+    0.0075
+  ],
+  "brier": 0.0026,
+  "brier_ci": [
+    0.0019,
+    0.0032
+  ],
+  "min_per_class_recall": 0.9613,
+  "min_per_class_recall_ci": [
+    0.9366,
+    0.9753
+  ],
+  "min_per_class_auc": 0.9986,
+  "min_per_class_auc_ci": [
+    0.9962,
+    0.9994
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "dataset": "bloodmnist",
+  "model": "tf_efficientnetv2_s.in21k",
+  "model_type": "cnn",
+  "num_classes": 8,
+  "best_epoch": 14,
+  "best_val_auc_macro_ovr": 1.0,
+  "checkpoint": "results/bloodmnist_tf_efficientnetv2_s.in21k_best.pth",
+  "test_predictions_file": "results/bloodmnist_tf_efficientnetv2_s.in21k_test_predictions.npz",
+  "training_history_file": "results/bloodmnist_tf_efficientnetv2_s.in21k_history.json",
+  "train_time_s": 1290.5,
+  "per_class": {
+    "class_names": [
+      "basophil",
+      "eosinophil",
+      "erythroblast",
+      "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+      "lymphocyte",
+      "monocyte",
+      "neutrophil",
+      "platelet"
+    ],
+    "recall": [
+      1.0,
+      1.0,
+      0.9903536977491961,
+      0.9689119170984456,
+      0.9917695473251029,
+      0.9859154929577465,
+      0.9804804804804805,
+      1.0
+    ],
+    "f1": [
+      0.9959183673469387,
+      0.9991993594875901,
+      0.9951534733441034,
+      0.9739583333333334,
+      0.9877049180327869,
+      0.9859154929577465,
+      0.9775449101796407,
+      1.0
+    ],
+    "auc_ovr": [
+      1.0,
+      0.9998186587277578,
+      0.999989660983654,
+      0.9993564336579728,
+      0.9997798651738935,
+      0.9992333664082036,
+      0.998018890033409,
+      1.0
+    ]
+  },
+  "accuracy": 0.9883,
+  "accuracy_ci": [
+    0.9848,
+    0.9918
+  ],
+  "balanced_accuracy": 0.9897,
+  "balanced_accuracy_ci": [
+    0.9862,
+    0.9928
+  ],
+  "f1_macro": 0.9894,
+  "f1_macro_ci": [
+    0.9858,
+    0.9926
+  ],
+  "auc_macro_ovr": 0.9995,
+  "auc_macro_ovr_ci": [
+    0.999,
+    0.9999
+  ],
+  "ap_macro": 0.9978,
+  "ap_macro_ci": [
+    0.9956,
+    0.9994
+  ],
+  "mcc": 0.9863,
+  "mcc_ci": [
+    0.9822,
+    0.9904
+  ],
+  "cohen_kappa": 0.9863,
+  "cohen_kappa_ci": [
+    0.9822,
+    0.9904
+  ],
+  "ece": 0.0091,
+  "ece_ci": [
+    0.0063,
+    0.0127
+  ],
+  "brier": 0.0025,
+  "brier_ci": [
+    0.0018,
+    0.0033
+  ],
+  "min_per_class_recall": 0.9689,
+  "min_per_class_recall_ci": [
+    0.9542,
+    0.9792
+  ],
+  "min_per_class_auc": 0.998,
+  "min_per_class_auc_ci": [
+    0.9951,
+    0.9995
+  ]
+}

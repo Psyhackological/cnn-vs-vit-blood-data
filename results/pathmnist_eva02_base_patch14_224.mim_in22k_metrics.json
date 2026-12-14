@@ -1,0 +1,113 @@
+{
+  "dataset": "pathmnist",
+  "model": "eva02_base_patch14_224.mim_in22k",
+  "model_type": "vit",
+  "num_classes": 9,
+  "best_epoch": 30,
+  "best_val_auc_macro_ovr": 1.0,
+  "checkpoint": "results/pathmnist_eva02_base_patch14_224.mim_in22k_best.pth",
+  "test_predictions_file": "results/pathmnist_eva02_base_patch14_224.mim_in22k_test_predictions.npz",
+  "training_history_file": "results/pathmnist_eva02_base_patch14_224.mim_in22k_history.json",
+  "train_time_s": 35302.5,
+  "per_class": {
+    "class_names": [
+      "adipose",
+      "background",
+      "debris",
+      "lymphocytes",
+      "mucus",
+      "smooth muscle",
+      "normal colon mucosa",
+      "cancer-associated stroma",
+      "colorectal adenocarcinoma epithelium"
+    ],
+    "recall": [
+      0.9790732436472347,
+      1.0,
+      0.9734513274336283,
+      1.0,
+      0.936231884057971,
+      0.8885135135135135,
+      0.9487179487179487,
+      0.7078384798099763,
+      0.9667477696674777
+    ],
+    "f1": [
+      0.9823772028496438,
+      1.0,
+      0.9455587392550143,
+      0.9837083010085338,
+      0.9330765527202696,
+      0.8559804719283971,
+      0.9448924731182796,
+      0.8198074277854195,
+      0.9570453633079085
+    ],
+    "auc_ovr": [
+      0.9993880328470347,
+      1.0,
+      0.9991552753892784,
+      0.9999190393439874,
+      0.9973931911180293,
+      0.9928795342473621,
+      0.9984222326037416,
+      0.9807983654414858,
+      0.998153532740069
+    ]
+  },
+  "accuracy": 0.9483,
+  "accuracy_ci": [
+    0.9433,
+    0.9532
+  ],
+  "balanced_accuracy": 0.9334,
+  "balanced_accuracy_ci": [
+    0.9271,
+    0.9401
+  ],
+  "f1_macro": 0.9358,
+  "f1_macro_ci": [
+    0.9293,
+    0.942
+  ],
+  "auc_macro_ovr": 0.9962,
+  "auc_macro_ovr_ci": [
+    0.9954,
+    0.997
+  ],
+  "ap_macro": 0.9768,
+  "ap_macro_ci": [
+    0.9729,
+    0.9805
+  ],
+  "mcc": 0.9408,
+  "mcc_ci": [
+    0.935,
+    0.9463
+  ],
+  "cohen_kappa": 0.9406,
+  "cohen_kappa_ci": [
+    0.9348,
+    0.9462
+  ],
+  "ece": 0.0417,
+  "ece_ci": [
+    0.0372,
+    0.0466
+  ],
+  "brier": 0.0101,
+  "brier_ci": [
+    0.0092,
+    0.0111
+  ],
+  "min_per_class_recall": 0.7078,
+  "min_per_class_recall_ci": [
+    0.665,
+    0.7489
+  ],
+  "min_per_class_auc": 0.9808,
+  "min_per_class_auc_ci": [
+    0.9743,
+    0.9864
+  ]
+}

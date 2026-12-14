@@ -1,0 +1,105 @@
+{
+  "dataset": "dermamnist",
+  "model": "tf_efficientnetv2_s.in21k",
+  "model_type": "cnn",
+  "num_classes": 7,
+  "best_epoch": 28,
+  "best_val_auc_macro_ovr": 0.9874,
+  "checkpoint": "results/dermamnist_tf_efficientnetv2_s.in21k_best.pth",
+  "test_predictions_file": "results/dermamnist_tf_efficientnetv2_s.in21k_test_predictions.npz",
+  "training_history_file": "results/dermamnist_tf_efficientnetv2_s.in21k_history.json",
+  "train_time_s": 1101.1,
+  "per_class": {
+    "class_names": [
+      "actinic keratoses and intraepithelial carcinoma",
+      "basal cell carcinoma",
+      "benign keratosis-like lesions",
+      "dermatofibroma",
+      "melanoma",
+      "melanocytic nevi",
+      "vascular lesions"
+    ],
+    "recall": [
+      0.6363636363636364,
+      0.8252427184466019,
+      0.8181818181818182,
+      0.8260869565217391,
+      0.757847533632287,
+      0.9500372856077554,
+      0.896551724137931
+    ],
+    "f1": [
+      0.7706422018348624,
+      0.8333333333333334,
+      0.7894736842105263,
+      0.7916666666666666,
+      0.7363834422657952,
+      0.9528795811518325,
+      0.8666666666666667
+    ],
+    "auc_ovr": [
+      0.977784549986716,
+      0.9940277480015925,
+      0.9771021135727018,
+      0.9971263107094284,
+      0.9597293311792565,
+      0.9813279965499583,
+      0.9993717716040764
+    ]
+  },
+  "accuracy": 0.8953,
+  "accuracy_ci": [
+    0.8823,
+    0.9072
+  ],
+  "balanced_accuracy": 0.8158,
+  "balanced_accuracy_ci": [
+    0.7803,
+    0.8505
+  ],
+  "f1_macro": 0.8201,
+  "f1_macro_ci": [
+    0.7871,
+    0.8485
+  ],
+  "auc_macro_ovr": 0.9838,
+  "auc_macro_ovr_ci": [
+    0.9792,
+    0.9875
+  ],
+  "ap_macro": 0.8955,
+  "ap_macro_ci": [
+    0.87,
+    0.9191
+  ],
+  "mcc": 0.801,
+  "mcc_ci": [
+    0.7776,
+    0.8239
+  ],
+  "cohen_kappa": 0.8008,
+  "cohen_kappa_ci": [
+    0.7772,
+    0.8234
+  ],
+  "ece": 0.0708,
+  "ece_ci": [
+    0.0612,
+    0.0841
+  ],
+  "brier": 0.0248,
+  "brier_ci": [
+    0.0219,
+    0.0278
+  ],
+  "min_per_class_recall": 0.6364,
+  "min_per_class_recall_ci": [
+    0.5217,
+    0.7377
+  ],
+  "min_per_class_auc": 0.9597,
+  "min_per_class_auc_ci": [
+    0.9471,
+    0.9703
+  ]
+}

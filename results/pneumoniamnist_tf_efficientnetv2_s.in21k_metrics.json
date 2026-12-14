@@ -1,0 +1,85 @@
+{
+  "dataset": "pneumoniamnist",
+  "model": "tf_efficientnetv2_s.in21k",
+  "model_type": "cnn",
+  "num_classes": 2,
+  "best_epoch": 9,
+  "best_val_auc_macro_ovr": 0.9994,
+  "checkpoint": "results/pneumoniamnist_tf_efficientnetv2_s.in21k_best.pth",
+  "test_predictions_file": "results/pneumoniamnist_tf_efficientnetv2_s.in21k_test_predictions.npz",
+  "training_history_file": "results/pneumoniamnist_tf_efficientnetv2_s.in21k_history.json",
+  "train_time_s": 357.5,
+  "per_class": {
+    "class_names": [
+      "normal",
+      "pneumonia"
+    ],
+    "recall": [
+      0.8376068376068376,
+      0.9923076923076923
+    ],
+    "f1": [
+      0.9053117782909931,
+      0.9496932515337423
+    ],
+    "auc_ovr": [
+      0.9900613631382863,
+      0.9878862590401052
+    ]
+  },
+  "accuracy": 0.9343,
+  "accuracy_ci": [
+    0.9135,
+    0.9535
+  ],
+  "balanced_accuracy": 0.915,
+  "balanced_accuracy_ci": [
+    0.889,
+    0.9375
+  ],
+  "f1_macro": 0.9275,
+  "f1_macro_ci": [
+    0.9037,
+    0.948
+  ],
+  "auc_macro_ovr": 0.9879,
+  "auc_macro_ovr_ci": [
+    0.9791,
+    0.9951
+  ],
+  "ap_macro": 0.9878,
+  "ap_macro_ci": [
+    0.9791,
+    0.9947
+  ],
+  "mcc": 0.8621,
+  "mcc_ci": [
+    0.8199,
+    0.8998
+  ],
+  "cohen_kappa": 0.8555,
+  "cohen_kappa_ci": [
+    0.8088,
+    0.8962
+  ],
+  "ece": 0.0498,
+  "ece_ci": [
+    0.0367,
+    0.0708
+  ],
+  "brier": 0.0541,
+  "brier_ci": [
+    0.0377,
+    0.0714
+  ],
+  "min_per_class_recall": 0.8376,
+  "min_per_class_recall_ci": [
+    0.7869,
+    0.8819
+  ],
+  "min_per_class_auc": 0.9879,
+  "min_per_class_auc_ci": [
+    0.9791,
+    0.9951
+  ]
+}

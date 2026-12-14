@@ -1,0 +1,1650 @@
+[
+  {
+    "dataset": "bloodmnist",
+    "model": "tf_efficientnetv2_s.in21k",
+    "model_type": "cnn",
+    "num_classes": 8,
+    "best_epoch": 14,
+    "best_val_auc_macro_ovr": 1.0,
+    "checkpoint": "results/bloodmnist_tf_efficientnetv2_s.in21k_best.pth",
+    "test_predictions_file": "results/bloodmnist_tf_efficientnetv2_s.in21k_test_predictions.npz",
+    "training_history_file": "results/bloodmnist_tf_efficientnetv2_s.in21k_history.json",
+    "train_time_s": 1290.5,
+    "per_class": {
+      "class_names": [
+        "basophil",
+        "eosinophil",
+        "erythroblast",
+        "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+        "lymphocyte",
+        "monocyte",
+        "neutrophil",
+        "platelet"
+      ],
+      "recall": [
+        1.0,
+        1.0,
+        0.9903536977491961,
+        0.9689119170984456,
+        0.9917695473251029,
+        0.9859154929577465,
+        0.9804804804804805,
+        1.0
+      ],
+      "f1": [
+        0.9959183673469387,
+        0.9991993594875901,
+        0.9951534733441034,
+        0.9739583333333334,
+        0.9877049180327869,
+        0.9859154929577465,
+        0.9775449101796407,
+        1.0
+      ],
+      "auc_ovr": [
+        1.0,
+        0.9998186587277578,
+        0.999989660983654,
+        0.9993564336579728,
+        0.9997798651738935,
+        0.9992333664082036,
+        0.998018890033409,
+        1.0
+      ]
+    },
+    "accuracy": 0.9883,
+    "accuracy_ci": [
+      0.9848,
+      0.9918
+    ],
+    "balanced_accuracy": 0.9897,
+    "balanced_accuracy_ci": [
+      0.9862,
+      0.9928
+    ],
+    "f1_macro": 0.9894,
+    "f1_macro_ci": [
+      0.9858,
+      0.9926
+    ],
+    "auc_macro_ovr": 0.9995,
+    "auc_macro_ovr_ci": [
+      0.999,
+      0.9999
+    ],
+    "ap_macro": 0.9978,
+    "ap_macro_ci": [
+      0.9956,
+      0.9994
+    ],
+    "mcc": 0.9863,
+    "mcc_ci": [
+      0.9822,
+      0.9904
+    ],
+    "cohen_kappa": 0.9863,
+    "cohen_kappa_ci": [
+      0.9822,
+      0.9904
+    ],
+    "ece": 0.0091,
+    "ece_ci": [
+      0.0063,
+      0.0127
+    ],
+    "brier": 0.0025,
+    "brier_ci": [
+      0.0018,
+      0.0033
+    ],
+    "min_per_class_recall": 0.9689,
+    "min_per_class_recall_ci": [
+      0.9542,
+      0.9792
+    ],
+    "min_per_class_auc": 0.998,
+    "min_per_class_auc_ci": [
+      0.9951,
+      0.9995
+    ]
+  },
+  {
+    "dataset": "bloodmnist",
+    "model": "deit3_small_patch16_224.fb_in22k_ft_in1k",
+    "model_type": "vit",
+    "num_classes": 8,
+    "best_epoch": 6,
+    "best_val_auc_macro_ovr": 0.9999,
+    "checkpoint": "results/bloodmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_best.pth",
+    "test_predictions_file": "results/bloodmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_test_predictions.npz",
+    "training_history_file": "results/bloodmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_history.json",
+    "train_time_s": 483.7,
+    "per_class": {
+      "class_names": [
+        "basophil",
+        "eosinophil",
+        "erythroblast",
+        "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+        "lymphocyte",
+        "monocyte",
+        "neutrophil",
+        "platelet"
+      ],
+      "recall": [
+        0.9918032786885246,
+        1.0,
+        0.9967845659163987,
+        0.9827288428324698,
+        0.9835390946502057,
+        0.9612676056338029,
+        0.9714714714714715,
+        1.0
+      ],
+      "f1": [
+        0.9938398357289527,
+        0.9991993594875901,
+        0.9872611464968153,
+        0.9701619778346121,
+        0.9855670103092784,
+        0.975,
+        0.9803030303030303,
+        1.0
+      ],
+      "auc_ovr": [
+        0.9999935499517537,
+        0.9996625276165856,
+        0.9999855253771157,
+        0.9991966055673654,
+        0.9997118823599489,
+        0.9987821413658874,
+        0.9986113154897184,
+        1.0
+      ]
+    },
+    "accuracy": 0.9863,
+    "accuracy_ci": [
+      0.9828,
+      0.9901
+    ],
+    "balanced_accuracy": 0.9859,
+    "balanced_accuracy_ci": [
+      0.9816,
+      0.9902
+    ],
+    "f1_macro": 0.9864,
+    "f1_macro_ci": [
+      0.9823,
+      0.9904
+    ],
+    "auc_macro_ovr": 0.9995,
+    "auc_macro_ovr_ci": [
+      0.999,
+      0.9999
+    ],
+    "ap_macro": 0.9969,
+    "ap_macro_ci": [
+      0.9937,
+      0.9992
+    ],
+    "mcc": 0.984,
+    "mcc_ci": [
+      0.9798,
+      0.9884
+    ],
+    "cohen_kappa": 0.9839,
+    "cohen_kappa_ci": [
+      0.9798,
+      0.9884
+    ],
+    "ece": 0.0033,
+    "ece_ci": [
+      0.0026,
+      0.0075
+    ],
+    "brier": 0.0026,
+    "brier_ci": [
+      0.0019,
+      0.0032
+    ],
+    "min_per_class_recall": 0.9613,
+    "min_per_class_recall_ci": [
+      0.9366,
+      0.9753
+    ],
+    "min_per_class_auc": 0.9986,
+    "min_per_class_auc_ci": [
+      0.9962,
+      0.9994
+    ]
+  },
+  {
+    "dataset": "bloodmnist",
+    "model": "convnextv2_base.fcmae",
+    "model_type": "cnn",
+    "num_classes": 8,
+    "best_epoch": 30,
+    "best_val_auc_macro_ovr": 0.9999,
+    "checkpoint": "results/bloodmnist_convnextv2_base.fcmae_best.pth",
+    "test_predictions_file": "results/bloodmnist_convnextv2_base.fcmae_test_predictions.npz",
+    "training_history_file": "results/bloodmnist_convnextv2_base.fcmae_history.json",
+    "train_time_s": 7324.1,
+    "per_class": {
+      "class_names": [
+        "basophil",
+        "eosinophil",
+        "erythroblast",
+        "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+        "lymphocyte",
+        "monocyte",
+        "neutrophil",
+        "platelet"
+      ],
+      "recall": [
+        1.0,
+        1.0,
+        0.9839228295819936,
+        0.9879101899827288,
+        0.9958847736625515,
+        0.9788732394366197,
+        0.9684684684684685,
+        1.0
+      ],
+      "f1": [
+        0.9959183673469387,
+        0.9976019184652278,
+        0.9886914378029079,
+        0.9719626168224299,
+        0.9918032786885246,
+        0.9858156028368794,
+        0.9824828636709825,
+        1.0
+      ],
+      "auc_ovr": [
+        0.999971619787716,
+        0.9996931808806139,
+        0.9988203182349231,
+        0.9991735125352625,
+        0.9994677916851191,
+        0.9986766310326094,
+        0.9984167470555856,
+        1.0
+      ]
+    },
+    "accuracy": 0.9883,
+    "accuracy_ci": [
+      0.9848,
+      0.9918
+    ],
+    "balanced_accuracy": 0.9894,
+    "balanced_accuracy_ci": [
+      0.986,
+      0.9928
+    ],
+    "f1_macro": 0.9893,
+    "f1_macro_ci": [
+      0.9859,
+      0.9926
+    ],
+    "auc_macro_ovr": 0.9993,
+    "auc_macro_ovr_ci": [
+      0.9987,
+      0.9998
+    ],
+    "ap_macro": 0.9964,
+    "ap_macro_ci": [
+      0.9932,
+      0.9989
+    ],
+    "mcc": 0.9864,
+    "mcc_ci": [
+      0.9824,
+      0.9904
+    ],
+    "cohen_kappa": 0.9863,
+    "cohen_kappa_ci": [
+      0.9823,
+      0.9904
+    ],
+    "ece": 0.0055,
+    "ece_ci": [
+      0.0038,
+      0.0094
+    ],
+    "brier": 0.0023,
+    "brier_ci": [
+      0.0017,
+      0.003
+    ],
+    "min_per_class_recall": 0.9685,
+    "min_per_class_recall_ci": [
+      0.9544,
+      0.9786
+    ],
+    "min_per_class_auc": 0.9984,
+    "min_per_class_auc_ci": [
+      0.9955,
+      0.9993
+    ]
+  },
+  {
+    "dataset": "bloodmnist",
+    "model": "eva02_base_patch14_224.mim_in22k",
+    "model_type": "vit",
+    "num_classes": 8,
+    "best_epoch": 8,
+    "best_val_auc_macro_ovr": 0.9997,
+    "checkpoint": "results/bloodmnist_eva02_base_patch14_224.mim_in22k_best.pth",
+    "test_predictions_file": "results/bloodmnist_eva02_base_patch14_224.mim_in22k_test_predictions.npz",
+    "training_history_file": "results/bloodmnist_eva02_base_patch14_224.mim_in22k_history.json",
+    "train_time_s": 2440.5,
+    "per_class": {
+      "class_names": [
+        "basophil",
+        "eosinophil",
+        "erythroblast",
+        "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+        "lymphocyte",
+        "monocyte",
+        "neutrophil",
+        "platelet"
+      ],
+      "recall": [
+        0.9918032786885246,
+        1.0,
+        0.9839228295819936,
+        0.9032815198618307,
+        0.9958847736625515,
+        0.9929577464788732,
+        0.984984984984985,
+        1.0
+      ],
+      "f1": [
+        0.9897750511247444,
+        0.9976019184652278,
+        0.9902912621359223,
+        0.9423423423423424,
+        0.9857433808553971,
+        0.9478991596638655,
+        0.973293768545994,
+        1.0
+      ],
+      "auc_ovr": [
+        0.9999587196912233,
+        0.9997140938551379,
+        0.9996050495755835,
+        0.9979495818338056,
+        0.9997397229408977,
+        0.9983095897668446,
+        0.9981949281404817,
+        1.0
+      ]
+    },
+    "accuracy": 0.9778,
+    "accuracy_ci": [
+      0.9728,
+      0.9828
+    ],
+    "balanced_accuracy": 0.9816,
+    "balanced_accuracy_ci": [
+      0.9772,
+      0.9859
+    ],
+    "f1_macro": 0.9784,
+    "f1_macro_ci": [
+      0.9734,
+      0.9834
+    ],
+    "auc_macro_ovr": 0.9992,
+    "auc_macro_ovr_ci": [
+      0.9986,
+      0.9997
+    ],
+    "ap_macro": 0.9962,
+    "ap_macro_ci": [
+      0.9938,
+      0.9982
+    ],
+    "mcc": 0.9742,
+    "mcc_ci": [
+      0.9685,
+      0.98
+    ],
+    "cohen_kappa": 0.9741,
+    "cohen_kappa_ci": [
+      0.9683,
+      0.9799
+    ],
+    "ece": 0.0092,
+    "ece_ci": [
+      0.0056,
+      0.0142
+    ],
+    "brier": 0.0045,
+    "brier_ci": [
+      0.0035,
+      0.0054
+    ],
+    "min_per_class_recall": 0.9033,
+    "min_per_class_recall_ci": [
+      0.8774,
+      0.9279
+    ],
+    "min_per_class_auc": 0.9979,
+    "min_per_class_auc_ci": [
+      0.9953,
+      0.9986
+    ]
+  },
+  {
+    "dataset": "dermamnist",
+    "model": "tf_efficientnetv2_s.in21k",
+    "model_type": "cnn",
+    "num_classes": 7,
+    "best_epoch": 28,
+    "best_val_auc_macro_ovr": 0.9874,
+    "checkpoint": "results/dermamnist_tf_efficientnetv2_s.in21k_best.pth",
+    "test_predictions_file": "results/dermamnist_tf_efficientnetv2_s.in21k_test_predictions.npz",
+    "training_history_file": "results/dermamnist_tf_efficientnetv2_s.in21k_history.json",
+    "train_time_s": 1101.1,
+    "per_class": {
+      "class_names": [
+        "actinic keratoses and intraepithelial carcinoma",
+        "basal cell carcinoma",
+        "benign keratosis-like lesions",
+        "dermatofibroma",
+        "melanoma",
+        "melanocytic nevi",
+        "vascular lesions"
+      ],
+      "recall": [
+        0.6363636363636364,
+        0.8252427184466019,
+        0.8181818181818182,
+        0.8260869565217391,
+        0.757847533632287,
+        0.9500372856077554,
+        0.896551724137931
+      ],
+      "f1": [
+        0.7706422018348624,
+        0.8333333333333334,
+        0.7894736842105263,
+        0.7916666666666666,
+        0.7363834422657952,
+        0.9528795811518325,
+        0.8666666666666667
+      ],
+      "auc_ovr": [
+        0.977784549986716,
+        0.9940277480015925,
+        0.9771021135727018,
+        0.9971263107094284,
+        0.9597293311792565,
+        0.9813279965499583,
+        0.9993717716040764
+      ]
+    },
+    "accuracy": 0.8953,
+    "accuracy_ci": [
+      0.8823,
+      0.9072
+    ],
+    "balanced_accuracy": 0.8158,
+    "balanced_accuracy_ci": [
+      0.7803,
+      0.8505
+    ],
+    "f1_macro": 0.8201,
+    "f1_macro_ci": [
+      0.7871,
+      0.8485
+    ],
+    "auc_macro_ovr": 0.9838,
+    "auc_macro_ovr_ci": [
+      0.9792,
+      0.9875
+    ],
+    "ap_macro": 0.8955,
+    "ap_macro_ci": [
+      0.87,
+      0.9191
+    ],
+    "mcc": 0.801,
+    "mcc_ci": [
+      0.7776,
+      0.8239
+    ],
+    "cohen_kappa": 0.8008,
+    "cohen_kappa_ci": [
+      0.7772,
+      0.8234
+    ],
+    "ece": 0.0708,
+    "ece_ci": [
+      0.0612,
+      0.0841
+    ],
+    "brier": 0.0248,
+    "brier_ci": [
+      0.0219,
+      0.0278
+    ],
+    "min_per_class_recall": 0.6364,
+    "min_per_class_recall_ci": [
+      0.5217,
+      0.7377
+    ],
+    "min_per_class_auc": 0.9597,
+    "min_per_class_auc_ci": [
+      0.9471,
+      0.9703
+    ]
+  },
+  {
+    "dataset": "dermamnist",
+    "model": "deit3_small_patch16_224.fb_in22k_ft_in1k",
+    "model_type": "vit",
+    "num_classes": 7,
+    "best_epoch": 27,
+    "best_val_auc_macro_ovr": 0.9809,
+    "checkpoint": "results/dermamnist_deit3_small_patch16_224.fb_in22k_ft_in1k_best.pth",
+    "test_predictions_file": "results/dermamnist_deit3_small_patch16_224.fb_in22k_ft_in1k_test_predictions.npz",
+    "training_history_file": "results/dermamnist_deit3_small_patch16_224.fb_in22k_ft_in1k_history.json",
+    "train_time_s": 670.6,
+    "per_class": {
+      "class_names": [
+        "actinic keratoses and intraepithelial carcinoma",
+        "basal cell carcinoma",
+        "benign keratosis-like lesions",
+        "dermatofibroma",
+        "melanoma",
+        "melanocytic nevi",
+        "vascular lesions"
+      ],
+      "recall": [
+        0.7272727272727273,
+        0.9029126213592233,
+        0.8136363636363636,
+        0.7391304347826086,
+        0.7399103139013453,
+        0.9530201342281879,
+        0.8620689655172413
+      ],
+      "f1": [
+        0.8067226890756303,
+        0.8532110091743119,
+        0.7902869757174393,
+        0.85,
+        0.7517084282460137,
+        0.9523099850968704,
+        0.8771929824561403
+      ],
+      "auc_ovr": [
+        0.9821760670136122,
+        0.9926597449797352,
+        0.9716984975808506,
+        0.991291185890405,
+        0.9561710779946954,
+        0.977197380124525,
+        0.9974521848387546
+      ]
+    },
+    "accuracy": 0.9002,
+    "accuracy_ci": [
+      0.8863,
+      0.9137
+    ],
+    "balanced_accuracy": 0.8197,
+    "balanced_accuracy_ci": [
+      0.7817,
+      0.8575
+    ],
+    "f1_macro": 0.8402,
+    "f1_macro_ci": [
+      0.8087,
+      0.8692
+    ],
+    "auc_macro_ovr": 0.9812,
+    "auc_macro_ovr_ci": [
+      0.9765,
+      0.9853
+    ],
+    "ap_macro": 0.8892,
+    "ap_macro_ci": [
+      0.8617,
+      0.9148
+    ],
+    "mcc": 0.8094,
+    "mcc_ci": [
+      0.7861,
+      0.8333
+    ],
+    "cohen_kappa": 0.8093,
+    "cohen_kappa_ci": [
+      0.7858,
+      0.8332
+    ],
+    "ece": 0.0786,
+    "ece_ci": [
+      0.0671,
+      0.0918
+    ],
+    "brier": 0.025,
+    "brier_ci": [
+      0.0219,
+      0.0285
+    ],
+    "min_per_class_recall": 0.7273,
+    "min_per_class_recall_ci": [
+      0.55,
+      0.7633
+    ],
+    "min_per_class_auc": 0.9562,
+    "min_per_class_auc_ci": [
+      0.9418,
+      0.968
+    ]
+  },
+  {
+    "dataset": "dermamnist",
+    "model": "convnextv2_base.fcmae",
+    "model_type": "cnn",
+    "num_classes": 7,
+    "best_epoch": 24,
+    "best_val_auc_macro_ovr": 0.9611,
+    "checkpoint": "results/dermamnist_convnextv2_base.fcmae_best.pth",
+    "test_predictions_file": "results/dermamnist_convnextv2_base.fcmae_test_predictions.npz",
+    "training_history_file": "results/dermamnist_convnextv2_base.fcmae_history.json",
+    "train_time_s": 4322.4,
+    "per_class": {
+      "class_names": [
+        "actinic keratoses and intraepithelial carcinoma",
+        "basal cell carcinoma",
+        "benign keratosis-like lesions",
+        "dermatofibroma",
+        "melanoma",
+        "melanocytic nevi",
+        "vascular lesions"
+      ],
+      "recall": [
+        0.6666666666666666,
+        0.7184466019417476,
+        0.7272727272727273,
+        0.34782608695652173,
+        0.600896860986547,
+        0.9433258762117822,
+        0.8275862068965517
+      ],
+      "f1": [
+        0.5945945945945946,
+        0.7437185929648241,
+        0.7476635514018691,
+        0.4444444444444444,
+        0.6426858513189448,
+        0.9294636296840558,
+        0.8
+      ],
+      "auc_ovr": [
+        0.9618594401987903,
+        0.965177176809286,
+        0.9589101094983448,
+        0.9342780678278418,
+        0.9371241060329252,
+        0.9568576318697608,
+        0.9684140723160687
+      ]
+    },
+    "accuracy": 0.8524,
+    "accuracy_ci": [
+      0.8374,
+      0.8678
+    ],
+    "balanced_accuracy": 0.6903,
+    "balanced_accuracy_ci": [
+      0.6488,
+      0.7337
+    ],
+    "f1_macro": 0.7004,
+    "f1_macro_ci": [
+      0.6586,
+      0.7388
+    ],
+    "auc_macro_ovr": 0.9547,
+    "auc_macro_ovr_ci": [
+      0.9429,
+      0.9647
+    ],
+    "ap_macro": 0.7509,
+    "ap_macro_ci": [
+      0.7113,
+      0.7944
+    ],
+    "mcc": 0.713,
+    "mcc_ci": [
+      0.6856,
+      0.7417
+    ],
+    "cohen_kappa": 0.7123,
+    "cohen_kappa_ci": [
+      0.685,
+      0.7412
+    ],
+    "ece": 0.0643,
+    "ece_ci": [
+      0.0557,
+      0.0808
+    ],
+    "brier": 0.0331,
+    "brier_ci": [
+      0.0298,
+      0.0365
+    ],
+    "min_per_class_recall": 0.3478,
+    "min_per_class_recall_ci": [
+      0.1665,
+      0.5455
+    ],
+    "min_per_class_auc": 0.9343,
+    "min_per_class_auc_ci": [
+      0.8745,
+      0.9463
+    ]
+  },
+  {
+    "dataset": "dermamnist",
+    "model": "eva02_base_patch14_224.mim_in22k",
+    "model_type": "vit",
+    "num_classes": 7,
+    "best_epoch": 24,
+    "best_val_auc_macro_ovr": 0.9561,
+    "checkpoint": "results/dermamnist_eva02_base_patch14_224.mim_in22k_best.pth",
+    "test_predictions_file": "results/dermamnist_eva02_base_patch14_224.mim_in22k_test_predictions.npz",
+    "training_history_file": "results/dermamnist_eva02_base_patch14_224.mim_in22k_history.json",
+    "train_time_s": 2858.1,
+    "per_class": {
+      "class_names": [
+        "actinic keratoses and intraepithelial carcinoma",
+        "basal cell carcinoma",
+        "benign keratosis-like lesions",
+        "dermatofibroma",
+        "melanoma",
+        "melanocytic nevi",
+        "vascular lesions"
+      ],
+      "recall": [
+        0.5454545454545454,
+        0.5242718446601942,
+        0.6409090909090909,
+        0.4782608695652174,
+        0.5201793721973094,
+        0.9157345264727815,
+        0.7586206896551724
+      ],
+      "f1": [
+        0.5217391304347826,
+        0.5684210526315789,
+        0.642369020501139,
+        0.4583333333333333,
+        0.5248868778280543,
+        0.910303928836175,
+        0.8
+      ],
+      "auc_ovr": [
+        0.963898916967509,
+        0.9667952997866324,
+        0.9361904761904761,
+        0.9415610055718862,
+        0.9031495825217798,
+        0.9502529132188711,
+        0.9950439759877145
+      ]
+    },
+    "accuracy": 0.802,
+    "accuracy_ci": [
+      0.7845,
+      0.819
+    ],
+    "balanced_accuracy": 0.6262,
+    "balanced_accuracy_ci": [
+      0.5803,
+      0.671
+    ],
+    "f1_macro": 0.6323,
+    "f1_macro_ci": [
+      0.589,
+      0.67
+    ],
+    "auc_macro_ovr": 0.951,
+    "auc_macro_ovr_ci": [
+      0.942,
+      0.9586
+    ],
+    "ap_macro": 0.6832,
+    "ap_macro_ci": [
+      0.6429,
+      0.729
+    ],
+    "mcc": 0.6189,
+    "mcc_ci": [
+      0.587,
+      0.6498
+    ],
+    "cohen_kappa": 0.6188,
+    "cohen_kappa_ci": [
+      0.5867,
+      0.6495
+    ],
+    "ece": 0.1138,
+    "ece_ci": [
+      0.0994,
+      0.1304
+    ],
+    "brier": 0.0437,
+    "brier_ci": [
+      0.0401,
+      0.0476
+    ],
+    "min_per_class_recall": 0.4783,
+    "min_per_class_recall_ci": [
+      0.2758,
+      0.5286
+    ],
+    "min_per_class_auc": 0.9031,
+    "min_per_class_auc_ci": [
+      0.884,
+      0.9186
+    ]
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "model": "tf_efficientnetv2_s.in21k",
+    "model_type": "cnn",
+    "num_classes": 2,
+    "best_epoch": 9,
+    "best_val_auc_macro_ovr": 0.9994,
+    "checkpoint": "results/pneumoniamnist_tf_efficientnetv2_s.in21k_best.pth",
+    "test_predictions_file": "results/pneumoniamnist_tf_efficientnetv2_s.in21k_test_predictions.npz",
+    "training_history_file": "results/pneumoniamnist_tf_efficientnetv2_s.in21k_history.json",
+    "train_time_s": 357.5,
+    "per_class": {
+      "class_names": [
+        "normal",
+        "pneumonia"
+      ],
+      "recall": [
+        0.8376068376068376,
+        0.9923076923076923
+      ],
+      "f1": [
+        0.9053117782909931,
+        0.9496932515337423
+      ],
+      "auc_ovr": [
+        0.9900613631382863,
+        0.9878862590401052
+      ]
+    },
+    "accuracy": 0.9343,
+    "accuracy_ci": [
+      0.9135,
+      0.9535
+    ],
+    "balanced_accuracy": 0.915,
+    "balanced_accuracy_ci": [
+      0.889,
+      0.9375
+    ],
+    "f1_macro": 0.9275,
+    "f1_macro_ci": [
+      0.9037,
+      0.948
+    ],
+    "auc_macro_ovr": 0.9879,
+    "auc_macro_ovr_ci": [
+      0.9791,
+      0.9951
+    ],
+    "ap_macro": 0.9878,
+    "ap_macro_ci": [
+      0.9791,
+      0.9947
+    ],
+    "mcc": 0.8621,
+    "mcc_ci": [
+      0.8199,
+      0.8998
+    ],
+    "cohen_kappa": 0.8555,
+    "cohen_kappa_ci": [
+      0.8088,
+      0.8962
+    ],
+    "ece": 0.0498,
+    "ece_ci": [
+      0.0367,
+      0.0708
+    ],
+    "brier": 0.0541,
+    "brier_ci": [
+      0.0377,
+      0.0714
+    ],
+    "min_per_class_recall": 0.8376,
+    "min_per_class_recall_ci": [
+      0.7869,
+      0.8819
+    ],
+    "min_per_class_auc": 0.9879,
+    "min_per_class_auc_ci": [
+      0.9791,
+      0.9951
+    ]
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "model": "deit3_small_patch16_224.fb_in22k_ft_in1k",
+    "model_type": "vit",
+    "num_classes": 2,
+    "best_epoch": 2,
+    "best_val_auc_macro_ovr": 0.9989,
+    "checkpoint": "results/pneumoniamnist_deit3_small_patch16_224.fb_in22k_ft_in1k_best.pth",
+    "test_predictions_file": "results/pneumoniamnist_deit3_small_patch16_224.fb_in22k_ft_in1k_test_predictions.npz",
+    "training_history_file": "results/pneumoniamnist_deit3_small_patch16_224.fb_in22k_ft_in1k_history.json",
+    "train_time_s": 116.2,
+    "per_class": {
+      "class_names": [
+        "normal",
+        "pneumonia"
+      ],
+      "recall": [
+        0.7222222222222222,
+        1.0
+      ],
+      "f1": [
+        0.8387096774193549,
+        0.9230769230769231
+      ],
+      "auc_ovr": [
+        0.9896559281174665,
+        0.9896559281174666
+      ]
+    },
+    "accuracy": 0.8958,
+    "accuracy_ci": [
+      0.8734,
+      0.9215
+    ],
+    "balanced_accuracy": 0.8611,
+    "balanced_accuracy_ci": [
+      0.8327,
+      0.8904
+    ],
+    "f1_macro": 0.8809,
+    "f1_macro_ci": [
+      0.8532,
+      0.9086
+    ],
+    "auc_macro_ovr": 0.9897,
+    "auc_macro_ovr_ci": [
+      0.9835,
+      0.9944
+    ],
+    "ap_macro": 0.9894,
+    "ap_macro_ci": [
+      0.9835,
+      0.994
+    ],
+    "mcc": 0.7868,
+    "mcc_ci": [
+      0.7434,
+      0.8324
+    ],
+    "cohen_kappa": 0.7647,
+    "cohen_kappa_ci": [
+      0.7119,
+      0.8186
+    ],
+    "ece": 0.0507,
+    "ece_ci": [
+      0.0343,
+      0.0746
+    ],
+    "brier": 0.0769,
+    "brier_ci": [
+      0.06,
+      0.0946
+    ],
+    "min_per_class_recall": 0.7222,
+    "min_per_class_recall_ci": [
+      0.6653,
+      0.7808
+    ],
+    "min_per_class_auc": 0.9897,
+    "min_per_class_auc_ci": [
+      0.9835,
+      0.9944
+    ]
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "model": "convnextv2_base.fcmae",
+    "model_type": "cnn",
+    "num_classes": 2,
+    "best_epoch": 25,
+    "best_val_auc_macro_ovr": 0.9984,
+    "checkpoint": "results/pneumoniamnist_convnextv2_base.fcmae_best.pth",
+    "test_predictions_file": "results/pneumoniamnist_convnextv2_base.fcmae_test_predictions.npz",
+    "training_history_file": "results/pneumoniamnist_convnextv2_base.fcmae_history.json",
+    "train_time_s": 2817.9,
+    "per_class": {
+      "class_names": [
+        "normal",
+        "pneumonia"
+      ],
+      "recall": [
+        0.6410256410256411,
+        0.9948717948717949
+      ],
+      "f1": [
+        0.7772020725388601,
+        0.9002320185614849
+      ],
+      "auc_ovr": [
+        0.978172255095332,
+        0.9781886916502303
+      ]
+    },
+    "accuracy": 0.8622,
+    "accuracy_ci": [
+      0.8365,
+      0.8894
+    ],
+    "balanced_accuracy": 0.8179,
+    "balanced_accuracy_ci": [
+      0.7893,
+      0.8493
+    ],
+    "f1_macro": 0.8387,
+    "f1_macro_ci": [
+      0.8081,
+      0.8698
+    ],
+    "auc_macro_ovr": 0.9782,
+    "auc_macro_ovr_ci": [
+      0.9679,
+      0.9865
+    ],
+    "ap_macro": 0.9781,
+    "ap_macro_ci": [
+      0.9679,
+      0.9864
+    ],
+    "mcc": 0.7172,
+    "mcc_ci": [
+      0.6718,
+      0.768
+    ],
+    "cohen_kappa": 0.6838,
+    "cohen_kappa_ci": [
+      0.6258,
+      0.743
+    ],
+    "ece": 0.1067,
+    "ece_ci": [
+      0.0848,
+      0.1315
+    ],
+    "brier": 0.1144,
+    "brier_ci": [
+      0.0903,
+      0.1352
+    ],
+    "min_per_class_recall": 0.641,
+    "min_per_class_recall_ci": [
+      0.5837,
+      0.7042
+    ],
+    "min_per_class_auc": 0.9782,
+    "min_per_class_auc_ci": [
+      0.9679,
+      0.9865
+    ]
+  },
+  {
+    "dataset": "pneumoniamnist",
+    "model": "eva02_base_patch14_224.mim_in22k",
+    "model_type": "vit",
+    "num_classes": 2,
+    "best_epoch": 27,
+    "best_val_auc_macro_ovr": 0.9966,
+    "checkpoint": "results/pneumoniamnist_eva02_base_patch14_224.mim_in22k_best.pth",
+    "test_predictions_file": "results/pneumoniamnist_eva02_base_patch14_224.mim_in22k_test_predictions.npz",
+    "training_history_file": "results/pneumoniamnist_eva02_base_patch14_224.mim_in22k_history.json",
+    "train_time_s": 1859.2,
+    "per_class": {
+      "class_names": [
+        "normal",
+        "pneumonia"
+      ],
+      "recall": [
+        0.5512820512820513,
+        0.9948717948717949
+      ],
+      "f1": [
+        0.7068493150684931,
+        0.8788221970554927
+      ],
+      "auc_ovr": [
+        0.9650887573964496,
+        0.9651051939513479
+      ]
+    },
+    "accuracy": 0.8285,
+    "accuracy_ci": [
+      0.8013,
+      0.8574
+    ],
+    "balanced_accuracy": 0.7731,
+    "balanced_accuracy_ci": [
+      0.7416,
+      0.8054
+    ],
+    "f1_macro": 0.7928,
+    "f1_macro_ci": [
+      0.7586,
+      0.8274
+    ],
+    "auc_macro_ovr": 0.9651,
+    "auc_macro_ovr_ci": [
+      0.9521,
+      0.977
+    ],
+    "ap_macro": 0.964,
+    "ap_macro_ci": [
+      0.9509,
+      0.9757
+    ],
+    "mcc": 0.6492,
+    "mcc_ci": [
+      0.6011,
+      0.7016
+    ],
+    "cohen_kappa": 0.5989,
+    "cohen_kappa_ci": [
+      0.5377,
+      0.6622
+    ],
+    "ece": 0.1229,
+    "ece_ci": [
+      0.0995,
+      0.1535
+    ],
+    "brier": 0.1413,
+    "brier_ci": [
+      0.1172,
+      0.1638
+    ],
+    "min_per_class_recall": 0.5513,
+    "min_per_class_recall_ci": [
+      0.4875,
+      0.6167
+    ],
+    "min_per_class_auc": 0.9651,
+    "min_per_class_auc_ci": [
+      0.9521,
+      0.977
+    ]
+  },
+  {
+    "dataset": "pathmnist",
+    "model": "tf_efficientnetv2_s.in21k",
+    "model_type": "cnn",
+    "num_classes": 9,
+    "best_epoch": 2,
+    "best_val_auc_macro_ovr": 1.0,
+    "checkpoint": "results/pathmnist_tf_efficientnetv2_s.in21k_best.pth",
+    "test_predictions_file": "results/pathmnist_tf_efficientnetv2_s.in21k_test_predictions.npz",
+    "training_history_file": "results/pathmnist_tf_efficientnetv2_s.in21k_history.json",
+    "train_time_s": 4555.9,
+    "per_class": {
+      "class_names": [
+        "adipose",
+        "background",
+        "debris",
+        "lymphocytes",
+        "mucus",
+        "smooth muscle",
+        "normal colon mucosa",
+        "cancer-associated stroma",
+        "colorectal adenocarcinoma epithelium"
+      ],
+      "recall": [
+        0.8004484304932735,
+        1.0,
+        0.9557522123893806,
+        0.9858044164037855,
+        0.9391304347826087,
+        0.8969594594594594,
+        0.9244264507422402,
+        0.498812351543943,
+        0.9902676399026764
+      ],
+      "f1": [
+        0.8814814814814815,
+        0.9848837209302326,
+        0.9391304347826087,
+        0.9615384615384616,
+        0.9423170140571983,
+        0.6878238341968912,
+        0.953375086986778,
+        0.660377358490566,
+        0.9614173228346456
+      ],
+      "auc_ovr": [
+        0.9958668709499635,
+        0.9998972791272864,
+        0.9944801838990056,
+        0.9996125454319396,
+        0.9982869698863613,
+        0.9812848196557212,
+        0.9988856284211071,
+        0.9710908899860448,
+        0.9993168909852658
+      ]
+    },
+    "accuracy": 0.9033,
+    "accuracy_ci": [
+      0.8962,
+      0.9103
+    ],
+    "balanced_accuracy": 0.888,
+    "balanced_accuracy_ci": [
+      0.88,
+      0.8956
+    ],
+    "f1_macro": 0.8858,
+    "f1_macro_ci": [
+      0.8773,
+      0.8938
+    ],
+    "auc_macro_ovr": 0.9932,
+    "auc_macro_ovr_ci": [
+      0.9922,
+      0.9941
+    ],
+    "ap_macro": 0.9549,
+    "ap_macro_ci": [
+      0.9493,
+      0.9601
+    ],
+    "mcc": 0.8916,
+    "mcc_ci": [
+      0.8838,
+      0.8993
+    ],
+    "cohen_kappa": 0.8892,
+    "cohen_kappa_ci": [
+      0.8809,
+      0.8971
+    ],
+    "ece": 0.0676,
+    "ece_ci": [
+      0.0622,
+      0.0745
+    ],
+    "brier": 0.0179,
+    "brier_ci": [
+      0.0166,
+      0.0192
+    ],
+    "min_per_class_recall": 0.4988,
+    "min_per_class_recall_ci": [
+      0.4467,
+      0.5484
+    ],
+    "min_per_class_auc": 0.9711,
+    "min_per_class_auc_ci": [
+      0.9659,
+      0.9764
+    ]
+  },
+  {
+    "dataset": "pathmnist",
+    "model": "deit3_small_patch16_224.fb_in22k_ft_in1k",
+    "model_type": "vit",
+    "num_classes": 9,
+    "best_epoch": 26,
+    "best_val_auc_macro_ovr": 1.0,
+    "checkpoint": "results/pathmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_best.pth",
+    "test_predictions_file": "results/pathmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_test_predictions.npz",
+    "training_history_file": "results/pathmnist_deit3_small_patch16_224.fb_in22k_ft_in1k_history.json",
+    "train_time_s": 9762.6,
+    "per_class": {
+      "class_names": [
+        "adipose",
+        "background",
+        "debris",
+        "lymphocytes",
+        "mucus",
+        "smooth muscle",
+        "normal colon mucosa",
+        "cancer-associated stroma",
+        "colorectal adenocarcinoma epithelium"
+      ],
+      "recall": [
+        0.9857997010463379,
+        1.0,
+        0.9852507374631269,
+        1.0,
+        0.9594202898550724,
+        0.8868243243243243,
+        0.941970310391363,
+        0.7458432304038005,
+        0.9732360097323601
+      ],
+      "f1": [
+        0.9876450767502808,
+        0.994131455399061,
+        0.9766081871345029,
+        0.9672006102212052,
+        0.9488772097467749,
+        0.8706467661691543,
+        0.9477257298031229,
+        0.8418230563002681,
+        0.970873786407767
+      ],
+      "auc_ovr": [
+        0.9997964587142536,
+        1.0,
+        0.9998620153775237,
+        0.999895425819317,
+        0.9978545850481324,
+        0.9914907222796567,
+        0.9985678952419456,
+        0.9707166199444113,
+        0.9987599300716753
+      ]
+    },
+    "accuracy": 0.956,
+    "accuracy_ci": [
+      0.9511,
+      0.961
+    ],
+    "balanced_accuracy": 0.942,
+    "balanced_accuracy_ci": [
+      0.9361,
+      0.9483
+    ],
+    "f1_macro": 0.9451,
+    "f1_macro_ci": [
+      0.9388,
+      0.9509
+    ],
+    "auc_macro_ovr": 0.9952,
+    "auc_macro_ovr_ci": [
+      0.994,
+      0.9963
+    ],
+    "ap_macro": 0.9727,
+    "ap_macro_ci": [
+      0.9673,
+      0.978
+    ],
+    "mcc": 0.9495,
+    "mcc_ci": [
+      0.9439,
+      0.9553
+    ],
+    "cohen_kappa": 0.9494,
+    "cohen_kappa_ci": [
+      0.9438,
+      0.9552
+    ],
+    "ece": 0.0368,
+    "ece_ci": [
+      0.0323,
+      0.0414
+    ],
+    "brier": 0.0087,
+    "brier_ci": [
+      0.0077,
+      0.0097
+    ],
+    "min_per_class_recall": 0.7458,
+    "min_per_class_recall_ci": [
+      0.7024,
+      0.7869
+    ],
+    "min_per_class_auc": 0.9707,
+    "min_per_class_auc_ci": [
+      0.961,
+      0.9791
+    ]
+  },
+  {
+    "dataset": "pathmnist",
+    "model": "convnextv2_base.fcmae",
+    "model_type": "cnn",
+    "num_classes": 9,
+    "best_epoch": 13,
+    "best_val_auc_macro_ovr": 1.0,
+    "checkpoint": "results/pathmnist_convnextv2_base.fcmae_best.pth",
+    "test_predictions_file": "results/pathmnist_convnextv2_base.fcmae_test_predictions.npz",
+    "training_history_file": "results/pathmnist_convnextv2_base.fcmae_history.json",
+    "train_time_s": 36310.3,
+    "per_class": {
+      "class_names": [
+        "adipose",
+        "background",
+        "debris",
+        "lymphocytes",
+        "mucus",
+        "smooth muscle",
+        "normal colon mucosa",
+        "cancer-associated stroma",
+        "colorectal adenocarcinoma epithelium"
+      ],
+      "recall": [
+        0.9678624813153961,
+        1.0,
+        0.9734513274336283,
+        0.9968454258675079,
+        0.9719806763285024,
+        0.8057432432432432,
+        0.9271255060728745,
+        0.8456057007125891,
+        0.9740470397404704
+      ],
+      "f1": [
+        0.9821767159651119,
+        0.9652421652421652,
+        0.873015873015873,
+        0.9913725490196078,
+        0.9691714836223507,
+        0.843501326259947,
+        0.9535045107564192,
+        0.8811881188118812,
+        0.9681580008061266
+      ],
+      "auc_ovr": [
+        0.9997816184948025,
+        1.0,
+        0.9956289058811202,
+        0.9999819284249971,
+        0.9991762675754611,
+        0.9575536089368056,
+        0.9989485043800441,
+        0.9913784348062,
+        0.9986729219759675
+      ]
+    },
+    "accuracy": 0.9514,
+    "accuracy_ci": [
+      0.9461,
+      0.9563
+    ],
+    "balanced_accuracy": 0.9403,
+    "balanced_accuracy_ci": [
+      0.9336,
+      0.9468
+    ],
+    "f1_macro": 0.9364,
+    "f1_macro_ci": [
+      0.9292,
+      0.943
+    ],
+    "auc_macro_ovr": 0.9935,
+    "auc_macro_ovr_ci": [
+      0.9922,
+      0.9948
+    ],
+    "ap_macro": 0.9769,
+    "ap_macro_ci": [
+      0.9733,
+      0.9806
+    ],
+    "mcc": 0.9443,
+    "mcc_ci": [
+      0.9384,
+      0.95
+    ],
+    "cohen_kappa": 0.9442,
+    "cohen_kappa_ci": [
+      0.9381,
+      0.9498
+    ],
+    "ece": 0.0308,
+    "ece_ci": [
+      0.0264,
+      0.0354
+    ],
+    "brier": 0.009,
+    "brier_ci": [
+      0.008,
+      0.0098
+    ],
+    "min_per_class_recall": 0.8057,
+    "min_per_class_recall_ci": [
+      0.7743,
+      0.8348
+    ],
+    "min_per_class_auc": 0.9576,
+    "min_per_class_auc_ci": [
+      0.9474,
+      0.9682
+    ]
+  },
+  {
+    "dataset": "pathmnist",
+    "model": "eva02_base_patch14_224.mim_in22k",
+    "model_type": "vit",
+    "num_classes": 9,
+    "best_epoch": 30,
+    "best_val_auc_macro_ovr": 1.0,
+    "checkpoint": "results/pathmnist_eva02_base_patch14_224.mim_in22k_best.pth",
+    "test_predictions_file": "results/pathmnist_eva02_base_patch14_224.mim_in22k_test_predictions.npz",
+    "training_history_file": "results/pathmnist_eva02_base_patch14_224.mim_in22k_history.json",
+    "train_time_s": 35302.5,
+    "per_class": {
+      "class_names": [
+        "adipose",
+        "background",
+        "debris",
+        "lymphocytes",
+        "mucus",
+        "smooth muscle",
+        "normal colon mucosa",
+        "cancer-associated stroma",
+        "colorectal adenocarcinoma epithelium"
+      ],
+      "recall": [
+        0.9790732436472347,
+        1.0,
+        0.9734513274336283,
+        1.0,
+        0.936231884057971,
+        0.8885135135135135,
+        0.9487179487179487,
+        0.7078384798099763,
+        0.9667477696674777
+      ],
+      "f1": [
+        0.9823772028496438,
+        1.0,
+        0.9455587392550143,
+        0.9837083010085338,
+        0.9330765527202696,
+        0.8559804719283971,
+        0.9448924731182796,
+        0.8198074277854195,
+        0.9570453633079085
+      ],
+      "auc_ovr": [
+        0.9993880328470347,
+        1.0,
+        0.9991552753892784,
+        0.9999190393439874,
+        0.9973931911180293,
+        0.9928795342473621,
+        0.9984222326037416,
+        0.9807983654414858,
+        0.998153532740069
+      ]
+    },
+    "accuracy": 0.9483,
+    "accuracy_ci": [
+      0.9433,
+      0.9532
+    ],
+    "balanced_accuracy": 0.9334,
+    "balanced_accuracy_ci": [
+      0.9271,
+      0.9401
+    ],
+    "f1_macro": 0.9358,
+    "f1_macro_ci": [
+      0.9293,
+      0.942
+    ],
+    "auc_macro_ovr": 0.9962,
+    "auc_macro_ovr_ci": [
+      0.9954,
+      0.997
+    ],
+    "ap_macro": 0.9768,
+    "ap_macro_ci": [
+      0.9729,
+      0.9805
+    ],
+    "mcc": 0.9408,
+    "mcc_ci": [
+      0.935,
+      0.9463
+    ],
+    "cohen_kappa": 0.9406,
+    "cohen_kappa_ci": [
+      0.9348,
+      0.9462
+    ],
+    "ece": 0.0417,
+    "ece_ci": [
+      0.0372,
+      0.0466
+    ],
+    "brier": 0.0101,
+    "brier_ci": [
+      0.0092,
+      0.0111
+    ],
+    "min_per_class_recall": 0.7078,
+    "min_per_class_recall_ci": [
+      0.665,
+      0.7489
+    ],
+    "min_per_class_auc": 0.9808,
+    "min_per_class_auc_ci": [
+      0.9743,
+      0.9864
+    ]
+  }
+]

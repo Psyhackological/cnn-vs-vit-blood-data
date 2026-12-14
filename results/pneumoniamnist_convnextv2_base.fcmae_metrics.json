@@ -1,0 +1,85 @@
+{
+  "dataset": "pneumoniamnist",
+  "model": "convnextv2_base.fcmae",
+  "model_type": "cnn",
+  "num_classes": 2,
+  "best_epoch": 25,
+  "best_val_auc_macro_ovr": 0.9984,
+  "checkpoint": "results/pneumoniamnist_convnextv2_base.fcmae_best.pth",
+  "test_predictions_file": "results/pneumoniamnist_convnextv2_base.fcmae_test_predictions.npz",
+  "training_history_file": "results/pneumoniamnist_convnextv2_base.fcmae_history.json",
+  "train_time_s": 2817.9,
+  "per_class": {
+    "class_names": [
+      "normal",
+      "pneumonia"
+    ],
+    "recall": [
+      0.6410256410256411,
+      0.9948717948717949
+    ],
+    "f1": [
+      0.7772020725388601,
+      0.9002320185614849
+    ],
+    "auc_ovr": [
+      0.978172255095332,
+      0.9781886916502303
+    ]
+  },
+  "accuracy": 0.8622,
+  "accuracy_ci": [
+    0.8365,
+    0.8894
+  ],
+  "balanced_accuracy": 0.8179,
+  "balanced_accuracy_ci": [
+    0.7893,
+    0.8493
+  ],
+  "f1_macro": 0.8387,
+  "f1_macro_ci": [
+    0.8081,
+    0.8698
+  ],
+  "auc_macro_ovr": 0.9782,
+  "auc_macro_ovr_ci": [
+    0.9679,
+    0.9865
+  ],
+  "ap_macro": 0.9781,
+  "ap_macro_ci": [
+    0.9679,
+    0.9864
+  ],
+  "mcc": 0.7172,
+  "mcc_ci": [
+    0.6718,
+    0.768
+  ],
+  "cohen_kappa": 0.6838,
+  "cohen_kappa_ci": [
+    0.6258,
+    0.743
+  ],
+  "ece": 0.1067,
+  "ece_ci": [
+    0.0848,
+    0.1315
+  ],
+  "brier": 0.1144,
+  "brier_ci": [
+    0.0903,
+    0.1352
+  ],
+  "min_per_class_recall": 0.641,
+  "min_per_class_recall_ci": [
+    0.5837,
+    0.7042
+  ],
+  "min_per_class_auc": 0.9782,
+  "min_per_class_auc_ci": [
+    0.9679,
+    0.9865
+  ]
+}
